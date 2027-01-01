@@ -14,7 +14,7 @@ import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import { ArrowRightAlt } from '@mui/icons-material';
 
 import AppButton from '../../components/Button';
-import Avatar from './Avatar2.png'
+import Avatar from './Avatar.png'
 // endregion
 
 gsap.registerPlugin(ScrollTrigger);
